@@ -69,7 +69,7 @@ A vulnerability scanner tells you "this vulnerability **might** be there", but i
 On the other side, defenders have a clever trap called a **Honeypot**: a fake machine that nobody has any legitimate reason to connect to, so any connection to it is automatically suspicious.
 
 > [!TIP]
-> Pentesting with its types and phases, the difference between Red, Blue, and Purple Teams, and honeypots with their types are all explained in detail in Essentials: [Penetration Testing, Red Teaming & Purple Teaming](https://ammaryasser28.github.io/?t=essentials&n=10%20-%20Vulnerability%20Management%20%26%20Security%20Testing%2F02%20-%20Penetration%20Testing%2C%20Red%20Teaming%20%26%20Purple%20Teaming.md&lang=en) and [Network Access Control & Honeypots](https://ammaryasser28.github.io/?t=essentials&n=03%20-%20Network%20Security%20Architecture%2F05%20-%20Network%20Access%20Control%20%26%20Honeypots.md&lang=en).
+> Pentesting with its types and phases, the difference between Red, Blue, and Purple Teams, and honeypots with their types are all explained in detail in Essentials: [Penetration Testing, Red Teaming & Purple Teaming](https://bnyasser.com/?t=essentials&n=10%20-%20Vulnerability%20Management%20%26%20Security%20Testing%2F02%20-%20Penetration%20Testing%2C%20Red%20Teaming%20%26%20Purple%20Teaming.md&lang=en) and [Network Access Control & Honeypots](https://bnyasser.com/?t=essentials&n=03%20-%20Network%20Security%20Architecture%2F05%20-%20Network%20Access%20Control%20%26%20Honeypots.md&lang=en).
 
 ## Sandbox: A Safe Room for Suspicious Files
 

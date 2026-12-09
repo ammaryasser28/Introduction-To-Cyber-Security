@@ -97,7 +97,7 @@ Sinkholes are also widely used by security teams to stop **malware**: if a virus
 > Using a sinkhole against malware is an excellent example of how a tool originally designed for one purpose (preventing employees from accessing certain sites) can be adopted and used as a much broader defensive tool in cybersecurity.
 
 > [!NOTE]
-> The in-depth explanation of the sinkhole, how an attacker can bypass it with the Host header and SNI, and how that bypass gets detected, is in the [DNS Sinkhole — How It Works & How It Can Be Bypassed](https://ammaryasser28.github.io/?t=essentials&n=03%20-%20Network%20Security%20Architecture%2F07%20-%20DNS%20Sinkhole%20%E2%80%94%20How%20It%20Works%20%26%20How%20It%20Can%20Be%20Bypassed.md&lang=en) note in Essentials.
+> The in-depth explanation of the sinkhole, how an attacker can bypass it with the Host header and SNI, and how that bypass gets detected, is in the [DNS Sinkhole — How It Works & How It Can Be Bypassed](https://bnyasser.com/?t=essentials&n=03%20-%20Network%20Security%20Architecture%2F07%20-%20DNS%20Sinkhole%20%E2%80%94%20How%20It%20Works%20%26%20How%20It%20Can%20Be%20Bypassed.md&lang=en) note in Essentials.
 
 ## Firewall Rules vs. Sinkhole Diagram
 

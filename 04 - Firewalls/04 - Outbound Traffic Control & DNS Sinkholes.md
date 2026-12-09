@@ -97,7 +97,7 @@ By the end of this section, you will be able to:
 > استخدام الـ Sinkhole ضد الـ Malware مثال ممتاز على إزاي أداة الأصل مصممة لحاجة (منع دخول موظفين لمواقع معينة) ممكن تتبنى وتُستخدم كأداة دفاعية أوسع بكتير في مجال الأمن السيبراني.
 
 > [!NOTE]
-> الشرح العميق للـ Sinkhole، وإزاي المهاجم ممكن يتخطاه بالـ Host header والـ SNI وإزاي ده بيتكشف، موجود في نوت [DNS Sinkhole — How It Works & How It Can Be Bypassed](https://ammaryasser28.github.io/?t=essentials&n=03%20-%20Network%20Security%20Architecture%2F07%20-%20DNS%20Sinkhole%20%E2%80%94%20How%20It%20Works%20%26%20How%20It%20Can%20Be%20Bypassed.md).
+> الشرح العميق للـ Sinkhole، وإزاي المهاجم ممكن يتخطاه بالـ Host header والـ SNI وإزاي ده بيتكشف، موجود في نوت [DNS Sinkhole — How It Works & How It Can Be Bypassed](https://bnyasser.com/?t=essentials&n=03%20-%20Network%20Security%20Architecture%2F07%20-%20DNS%20Sinkhole%20%E2%80%94%20How%20It%20Works%20%26%20How%20It%20Can%20Be%20Bypassed.md).
 
 ## Firewall Rules vs. Sinkhole Diagram
 
